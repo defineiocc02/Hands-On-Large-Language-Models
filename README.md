@@ -1,14 +1,12 @@
-# Hands-On-Large-Language-Models
-
-![状态](https://img.shields.io/badge/%E7%8A%B6%E6%80%81-fork-8250df?style=flat-square) ![类型](https://img.shields.io/badge/%E7%B1%BB%E5%9E%8B-%E6%95%99%E6%9D%90%E4%BB%A3%E7%A0%81-6e7781?style=flat-square) ![技术栈](https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E6%A0%88-Jupyter-6e7781?style=flat-square) ![许可](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT-2ea043?style=flat-square)
-
-> **这是 fork** · 上游：[HandsOnLLM/Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)
-> 本地增量：仅阅读参考，无代码改动（以本仓库提交记录为准）。
-> 同步策略：不主动跟进；需要时用 GitHub 的 Sync fork。
+> **Fork**　[HandsOnLLM/Hands-On-Large-Language-Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)
+>
+> 保留书中的示例和实验环境，便于按章阅读。示例和作者介绍沿用上游说明。
+>
+> [第一章](chapter01/) · [环境配置](environment.yml) · [补充材料](bonus/) · [许可](LICENSE)
 
 ---
 
-﻿# Hands-On Large Language Models
+# Hands-On Large Language Models
 
 <a href="https://www.linkedin.com/in/jalammar/"><img src="https://img.shields.io/badge/Follow%20Jay-blue.svg?logo=linkedin"></a>
 <a href="https://www.linkedin.com/in/mgrootendorst/"><img src="https://img.shields.io/badge/Follow%20Maarten-blue.svg?logo=linkedin"></a>
